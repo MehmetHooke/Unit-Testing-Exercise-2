@@ -12,13 +12,18 @@ function App() {
 
   return (
     <>
-    <div className="main-page" id='center'>
-      <h1 >Hello World</h1>
-      <CustomButton >Submit</CustomButton>
-      <MessageBox message='Merhaba'></MessageBox>
-    </div>
-       
-  
+      <div className="main-page" id='center'>
+        <h1 >Hello World</h1>
+        <CustomButton >Submit</CustomButton>
+        <MessageBox
+          title="Bilgi"
+          message="Tıkla bakalım"
+          onClick={() => alert("Tıklandı")}
+          style={{ backgroundColor: "black" }}
+        />
+      </div>
+
+
 
     </>
   )
