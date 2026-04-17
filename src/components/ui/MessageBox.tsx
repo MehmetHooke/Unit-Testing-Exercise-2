@@ -1,5 +1,4 @@
 import type { HTMLAttributes } from "react";
-import type React from "react"
 
 type MessageBoxProps = {
     title?: string;
@@ -27,7 +26,7 @@ const MessageBox = ({
                 borderRadius:12,
                 height:100,
                 width:200,
-                ...rest.style, // dışarıdan gelen style override edebilsin
+                ...rest.style,
             }}
         >
             {title && <h2>{title}</h2>}
