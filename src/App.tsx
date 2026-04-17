@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import CustomButton from './components/ui/Button'
+import MessageBox from './components/ui/MessageBox'
 
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
     <div className="main-page" id='center'>
       <h1 >Hello World</h1>
       <CustomButton >Submit</CustomButton>
+      <MessageBox message='Merhaba'></MessageBox>
     </div>
        
   
