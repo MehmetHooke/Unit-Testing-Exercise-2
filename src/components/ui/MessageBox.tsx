@@ -30,7 +30,7 @@ const MessageBox = ({
             }}
         >
             {title && <h2>{title}</h2>}
-            {message && <p>{message}</p>}
+            {message && <p data-testid="messagebox-message">{message}</p>}
             {children}
         </div>
         )

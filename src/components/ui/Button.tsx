@@ -25,6 +25,7 @@ const CustomButton: React.FC<ButtonProps> = ({
 
     return (
     <button
+    data-testid="custom-button"
     style={{...style}}
     disabled= {isLoading || props.disabled}
     {...props}
